@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SABAKL — Radiant Rituals</title>
+<title>SABAKL — Silent Rituals</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Tenor+Sans&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -68,13 +68,11 @@
 
   a{ color: inherit; text-decoration: none; }
 
-  /* ---------- droplet motif ---------- */
   .drop{
     display:inline-block;
     width: 9px; height: 12px;
   }
 
-  /* ---------- reveal on scroll ---------- */
   .reveal{
     opacity: 0;
     transform: translateY(26px);
@@ -90,7 +88,6 @@
     html{ scroll-behavior: auto; }
   }
 
-  /* ---------- nav ---------- */
   header{
     position: fixed;
     top: 0; left: 0; right: 0;
@@ -124,7 +121,6 @@
   }
   .nav-cta:hover{ border-color: var(--cream); background: rgba(244,239,230,0.06); }
 
-  /* ---------- hero ---------- */
   .hero{
     min-height: 100svh;
     display:flex;
@@ -152,9 +148,8 @@
   }
   .hero-tagline{
     margin-top: 20px;
-    font-family: 'Fraunces', serif;
-    font-style: italic;
-    font-size: clamp(14px, 1.6vw, 19px);
+    font-family: 'Tenor Sans', sans-serif;
+    font-size: clamp(13px, 1.5vw, 17px);
     letter-spacing: 0.3em;
     text-transform: uppercase;
     color: var(--rose);
@@ -193,27 +188,6 @@
   }
   .btn-ghost:hover{ color: var(--cream); border-color: var(--cream); }
 
-  .scroll-cue{
-    position:absolute;
-    bottom: 36px; left:50%; transform: translateX(-50%);
-    display:flex; flex-direction:column; align-items:center; gap:10px;
-    font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
-    color: var(--cream-dim);
-    opacity: 0.7;
-  }
-  .scroll-line{
-    width:1px; height: 46px;
-    background: linear-gradient(var(--cream-dim), transparent);
-    animation: dropfall 2.6s ease-in-out infinite;
-  }
-  @keyframes dropfall{
-    0%{ transform: scaleY(0); transform-origin: top; }
-    50%{ transform: scaleY(1); transform-origin: top; }
-    50.01%{ transform-origin: bottom; }
-    100%{ transform: scaleY(0); transform-origin: bottom; }
-  }
-
-  /* ---------- grain overlay ---------- */
   body::before{
     content:"";
     position: fixed;
@@ -225,7 +199,6 @@
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
   }
 
-  /* ---------- philosophy ---------- */
   .philosophy{
     padding: 170px 0 150px;
   }
@@ -254,7 +227,6 @@
     .phi-grid{ grid-template-columns: 1fr; gap: 40px; }
   }
 
-  /* ---------- ritual (AM/PM) ---------- */
   .ritual{
     display:grid;
     grid-template-columns: 1fr 1fr;
@@ -311,7 +283,6 @@
     .ritual-panel{ padding: 80px 32px; }
   }
 
-  /* ---------- pillars ---------- */
   .pillars{
     padding: 150px 0;
     border-top: 1px solid var(--line);
@@ -334,26 +305,35 @@
     border: 1px solid var(--line);
   }
   .pillar{
-    background: var(--oxblood);
-    padding: 56px 42px;
+    padding: 64px 42px;
   }
-  .pillar svg{ margin-bottom: 28px; }
+  .pillar.c1{ background: var(--blush); color: var(--ink); }
+  .pillar.c2{ background: var(--rose); color: var(--ink); }
+  .pillar.c3{ background: var(--dusk); color: var(--cream); }
+  .pillar .pillar-eyebrow{
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    margin-bottom: 22px;
+    display:block;
+  }
   .pillar h4{
     font-family:'Fraunces', serif;
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 400;
     margin-bottom: 14px;
   }
   .pillar p{
     font-size: 15px;
     line-height: 1.75;
-    color: var(--cream-dim);
   }
+  .pillar.c1 p, .pillar.c2 p{ color: rgba(23,6,6,0.68); }
+  .pillar.c3 p{ color: var(--cream-dim); }
   @media (max-width: 860px){
     .pillars-grid{ grid-template-columns: 1fr; }
   }
 
-  /* ---------- waitlist ---------- */
   .waitlist{
     padding: 150px 0 160px;
     text-align:center;
@@ -443,7 +423,6 @@
     color: rgba(244,239,230,0.4);
   }
 
-  /* ---------- footer ---------- */
   footer{
     border-top: 1px solid var(--line);
     padding: 60px 0 40px;
@@ -462,190 +441,4 @@
     letter-spacing: 0.06em;
   }
   .foot-tag{
-    font-size: 11px;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--cream-dim);
-    margin-top: 8px;
-  }
-  .foot-social{
-    display:flex; gap: 26px;
-  }
-  .foot-social a{
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--cream-dim);
-    border-bottom: 1px solid transparent;
-    padding-bottom: 3px;
-    transition: border-color 0.3s var(--ease), color 0.3s var(--ease);
-  }
-  .foot-social a:hover{ color: var(--cream); border-color: var(--cream); }
-  .foot-bottom{
-    display:flex; justify-content:space-between; flex-wrap:wrap; gap: 12px;
-    font-size: 11px;
-    color: rgba(244,239,230,0.35);
-    letter-spacing: 0.03em;
-  }
-</style>
-</head>
-<body>
-
-<header id="siteHeader">
-  <div class="wrap nav-inner">
-    <a href="#top" class="wordmark">SABAKL</a>
-    <a href="#waitlist" class="nav-cta">Join the waitlist</a>
-  </div>
-</header>
-
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="eyebrow"><span class="drop-line"></span> Coming soon <span class="drop-line"></span></div>
-      <h1 class="hero-word">SABAKL</h1>
-      <div class="hero-tagline">Radiant Rituals</div>
-      <p class="hero-sub">A forthcoming line of sensory oral care, for people who already take self-care seriously — everywhere except the sink. SABAKL is here to change that.</p>
-      <div class="hero-actions">
-        <a href="#waitlist" class="btn-primary">Join the waitlist</a>
-        <a href="#philosophy" class="btn-ghost">Learn more</a>
-      </div>
-    </div>
-    <div class="scroll-cue"><span>Scroll</span><span class="scroll-line"></span></div>
-  </section>
-
-  <!-- PHILOSOPHY -->
-  <section class="philosophy" id="philosophy">
-    <div class="wrap phi-grid">
-      <div class="phi-left reveal">
-        <div class="eyebrow">Our philosophy</div>
-        <h2>The ritual hiding in plain sight</h2>
-      </div>
-      <div class="phi-right reveal">
-        <p>Twice a day, without fail, you stand at the sink. It is one of the few moments guaranteed to you — and yet it's the one part of the routine the wellness world forgot.</p>
-        <p><strong>SABAKL exists to change that.</strong> We're building an oral care line with the same care given to skin, scent and sleep — considered formulas, deliberate texture, and packaging that earns its place on the counter.</p>
-        <p>Not a chore to get through. A ritual worth returning to.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- RITUAL AM/PM -->
-  <section class="ritual reveal">
-    <div class="ritual-panel am">
-      <div class="eyebrow">Morning</div>
-      <h3>Wake the senses</h3>
-      <p>The first formula in the SABAKL line is built for mornings — bright and invigorating, the kind of first five minutes that sets the tone for the rest of the day.</p>
-      <span class="ritual-tag">In development</span>
-    </div>
-    <div class="ritual-panel pm">
-      <div class="eyebrow">Evening</div>
-      <h3>Close the day well</h3>
-      <p>Its counterpart is built for evenings — calming, unhurried, a small closing ceremony before the rest your day has earned.</p>
-      <span class="ritual-tag">In development</span>
-    </div>
-  </section>
-
-  <!-- PILLARS -->
-  <section class="pillars">
-    <div class="wrap">
-      <div class="pillars-head reveal">
-        <div class="eyebrow">What we're building toward</div>
-        <h2>Three commitments, before a single product ships</h2>
-      </div>
-      <div class="pillars-grid reveal">
-        <div class="pillar">
-          <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M15 4L18 12L26 15L18 18L15 26L12 18L4 15L12 12L15 4Z" stroke="#E85D5D" stroke-width="1" stroke-linejoin="round"/></svg>
-          <h4>Considered formulas</h4>
-          <p>Every ingredient earns its place. Nothing added for the label, nothing left out for the margin.</p>
-        </div>
-        <div class="pillar">
-          <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M15 3C15 3 4 15 4 21C4 25.4 9 28 15 28C21 28 26 25.4 26 21C26 15 15 3 15 3Z" stroke="#E85D5D" stroke-width="1"/></svg>
-          <h4>Sensorial by design</h4>
-          <p>Texture, scent and finish are treated as seriously as efficacy — because a ritual you don't enjoy doesn't last.</p>
-        </div>
-        <div class="pillar">
-          <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="6" y="6" width="18" height="18" stroke="#E85D5D" stroke-width="1"/><rect x="11" y="11" width="8" height="8" stroke="#E85D5D" stroke-width="1"/></svg>
-          <h4>Quietly luxurious</h4>
-          <p>Packaging designed to be kept on the counter, not tucked in a drawer.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WAITLIST -->
-  <section class="waitlist" id="waitlist">
-    <div class="wrap">
-      <div class="eyebrow reveal">Be the first to know</div>
-      <h2 class="reveal">Nothing to buy yet. <em>Something worth waiting for.</em></h2>
-      <p class="waitlist-sub reveal">Join the SABAKL waitlist and we'll email you the moment the AM/PM ritual is ready — plus early access before it opens to everyone else.</p>
-
-      <form class="wl-form reveal" id="waitlistForm">
-        <input type="email" id="emailInput" placeholder="Your email address" required aria-label="Email address">
-        <button type="submit">Join the waitlist</button>
-      </form>
-      <div class="wl-success" id="wlSuccess">You're on the list. We'll be in touch when SABAKL is ready — thank you for waiting with us.</div>
-      <p class="wl-note reveal">No spam. Just word, once, when we launch.</p>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div>
-        <div class="foot-word">SABAKL</div>
-        <div class="foot-tag">Radiant Rituals</div>
-      </div>
-      <div class="foot-social">
-        <a href="mailto:studio@sabakl.com">studio@sabakl.com</a>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© <span id="year"></span> SABAKL. All rights reserved.</span>
-      <span>Made for mornings and evenings.</span>
-    </div>
-  </div>
-</footer>
-
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  // header on scroll
-  const header = document.getElementById('siteHeader');
-  window.addEventListener('scroll', () => {
-    header.classList.toggle('scrolled', window.scrollY > 40);
-  }, { passive: true });
-
-  // reveal on scroll
-  const revealEls = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        io.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-  revealEls.forEach(el => io.observe(el));
-
-  // waitlist form — front-end only for now.
-  // NOTE: to actually collect emails, wire this up to a real service
-  // (e.g. Mailchimp, Klaviyo, ConvertKit, or a simple backend endpoint)
-  // and replace the fetch/alert below with the real submission call.
-  const form = document.getElementById('waitlistForm');
-  const success = document.getElementById('wlSuccess');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    const email = document.getElementById('emailInput').value;
-    if (!email) return;
-
-    // Placeholder behavior — swap for a real API call when ready.
-    form.style.display = 'none';
-    success.classList.add('show');
-  });
-</script>
-
-</body>
-</html>
+    font-size:
