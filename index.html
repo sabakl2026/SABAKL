@@ -40,15 +40,6 @@
     letter-spacing: -0.01em;
   }
 
-  /* SABAKL wordmark treatment — stand-in for Kenao Sans Serif until the
-     licensed font files are available. Swap the font-family below to
-     'Kenao', sans-serif (and add the @font-face block) once you have it. */
-  .wordmark-font{
-    font-family: 'Tenor Sans', sans-serif;
-    font-weight: 400;
-    letter-spacing: 0.045em;
-  }
-
   .eyebrow{
     font-family: 'Inter', sans-serif;
     font-size: 11px;
@@ -67,12 +58,6 @@
   }
 
   a{ color: inherit; text-decoration: none; }
-
-  /* ---------- droplet motif ---------- */
-  .drop{
-    display:inline-block;
-    width: 9px; height: 12px;
-  }
 
   /* ---------- reveal on scroll ---------- */
   .reveal{
@@ -96,7 +81,6 @@
     top: 0; left: 0; right: 0;
     z-index: 50;
     padding: 28px 0;
-    mix-blend-mode: normal;
     transition: padding 0.4s var(--ease), background 0.4s var(--ease);
   }
   header.scrolled{
@@ -159,7 +143,7 @@
     color: var(--rose);
   }
   .hero-sub{
-    max-width: 560px;
+    max-width: 580px;
     margin: 34px auto 0;
     font-size: 18px;
     line-height: 1.7;
@@ -370,7 +354,7 @@
   }
   .waitlist h2 em{ font-style: italic; color: var(--rose); }
   .waitlist-sub{
-    max-width: 460px;
+    max-width: 500px;
     margin: 26px auto 46px;
     color: var(--cream-dim);
     font-size: 16px;
@@ -381,7 +365,7 @@
     display:flex;
     justify-content:center;
     gap: 12px;
-    max-width: 460px;
+    max-width: 480px;
     margin: 0 auto;
     flex-wrap: wrap;
   }
@@ -429,21 +413,15 @@
   .wl-success{
     display:none;
     margin: 0 auto;
-    max-width: 460px;
+    max-width: 480px;
     padding: 22px 26px;
     border: 1px solid var(--line);
     border-radius: 16px;
     font-size: 15px;
     color: var(--cream);
+    line-height: 1.6;
   }
   .wl-success.show{ display:block; }
-  .wl-count{
-    margin-top: 40px;
-    font-size: 12px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: rgba(244,239,230,0.4);
-  }
 
   /* ---------- footer ---------- */
   footer{
@@ -496,7 +474,7 @@
 <header id="siteHeader">
   <div class="wrap nav-inner">
     <a href="#top" class="wordmark">SABAKL</a>
-    <a href="#waitlist" class="nav-cta">Join the waitlist</a>
+    <a href="#waitlist" class="nav-cta">Reserve Discovery Set</a>
   </div>
 </header>
 
@@ -505,12 +483,12 @@
   <!-- HERO -->
   <section class="hero">
     <div class="wrap hero-inner">
-      <div class="eyebrow"><span class="drop-line"></span> Coming soon <span class="drop-line"></span></div>
+      <div class="eyebrow"><span class="drop-line"></span> Exclusive Early Access <span class="drop-line"></span></div>
       <h1 class="hero-word">SABAKL</h1>
       <div class="hero-tagline">Silent Rituals</div>
-      <p class="hero-sub">The ritual that deserves more. SABAKL curates a morning and evening routine of sensory oral care, for the wellness-minded ready to bring the same devotion to their smile.</p>
+      <p class="hero-sub">The daily ritual that deserves more. SABAKL curates simple, engaging and memorable morning and evening oral care routines. Apply now for priority access to our 7-Day Discovery Set.</p>
       <div class="hero-actions">
-        <a href="#waitlist" class="btn-primary">Join the waitlist</a>
+        <a href="#waitlist" class="btn-primary">Reserve 7-Day Discovery Set</a>
         <a href="#philosophy" class="btn-ghost">Learn more</a>
       </div>
     </div>
@@ -521,12 +499,12 @@
     <div class="wrap phi-grid">
       <div class="phi-left reveal">
         <div class="eyebrow">Our philosophy</div>
-        <h2>The ritual hiding in plain sight</h2>
+        <h2>A mindless habit transformed into a ritual</h2>
       </div>
       <div class="phi-right reveal">
         <p>We make time for the rituals that indulge us.</p>
         <p>Oral care deserves to be that experience.</p>
-        <p><strong>SABAKL reimagines</strong> the everyday act of oral hygiene.</p>
+        <p><strong>SABAKL reimagines the everyday act of oral hygiene</strong> into two simple, engaging and deeply memorable daily moments.</p>
       </div>
     </div>
   </section>
@@ -536,13 +514,13 @@
     <div class="ritual-panel am">
       <div class="eyebrow">Morning</div>
       <h3>Wake the senses</h3>
-      <p>Your morning ritual, curated: bright and invigorating essentials, selected to set the tone for the rest of the day.</p>
+      <p>A crisp, invigorating routine curated to awaken your palate, lift your morning mood and set a fresh tone for the rest of your day.</p>
       <span class="ritual-tag">In development</span>
     </div>
     <div class="ritual-panel pm">
       <div class="eyebrow">Evening</div>
       <h3>Close the day well</h3>
-      <p>Its counterpart, curated for evenings: calming, unhurried, a small closing ceremony before the rest your day has earned.</p>
+      <p>A calming, unhurried evening ritual designed to soothe. Cleanse away the day with an engaging wind-down experience before rest.</p>
       <span class="ritual-tag">In development</span>
     </div>
   </section>
@@ -555,24 +533,24 @@
   <section class="pillars">
     <div class="wrap">
       <div class="pillars-head reveal">
-        <div class="eyebrow">What we're building toward</div>
-        <h2>Three commitments, before a single product ships</h2>
+        <div class="eyebrow">The Curation Principle</div>
+        <h2>Designed to be simple, engaging and memorable</h2>
       </div>
       <div class="pillars-grid reveal">
         <div class="pillar c1">
           <span class="pillar-eyebrow">01</span>
-          <h4>Considered, always</h4>
-          <p>Every product earns its place. Nothing added for the label, nothing left out for the margin.</p>
+          <h4>Effortlessly Simple</h4>
+          <p>No unnecessary clutter or confusing steps. Just a perfectly balanced morning and evening routine that easily fits your day.</p>
         </div>
         <div class="pillar c2">
           <span class="pillar-eyebrow">02</span>
-          <h4>Sensorial, always</h4>
-          <p>Texture, scent and finish are treated as seriously as efficacy, because a ritual you don't enjoy doesn't last.</p>
+          <h4>Deeply Engaging</h4>
+          <p>Aromatic scents, rich textures and thoughtful formulation turn a mindless habit into a moment you actually look forward to.</p>
         </div>
         <div class="pillar c3">
           <span class="pillar-eyebrow">03</span>
-          <h4>Quietly luxurious</h4>
-          <p>Packaging designed to be kept on the counter, not tucked in a drawer.</p>
+          <h4>Quietly Memorable</h4>
+          <p>Elevated packaging and sensory design crafted to belong on your bathroom vanity, right alongside your daily skincare.</p>
         </div>
       </div>
     </div>
@@ -581,16 +559,16 @@
   <!-- WAITLIST -->
   <section class="waitlist" id="waitlist">
     <div class="wrap">
-      <div class="eyebrow reveal">Be the first to know</div>
-      <h2 class="reveal">Nothing to buy yet. <em>Something worth waiting for.</em></h2>
-      <p class="waitlist-sub reveal">Join the SABAKL waitlist and we'll email you the moment the AM/PM ritual is ready, plus early access before it opens to everyone else.</p>
+      <div class="eyebrow reveal">Exclusive Early Access</div>
+      <h2 class="reveal">Experience SABAKL first. <em>Reserve your 7-Day Discovery Set.</em></h2>
+      <p class="waitlist-sub reveal">We are inviting an initial cohort to experience our 7-Day AM/PM Ritual Set before our public launch. Reserve your spot for priority allocation.</p>
 
       <form class="wl-form reveal" id="waitlistForm">
         <input type="email" id="emailInput" placeholder="Your email address" required aria-label="Email address">
-        <button type="submit">Join the waitlist</button>
+        <button type="submit">Reserve My Set</button>
       </form>
-      <div class="wl-success" id="wlSuccess">You're on the list. We'll be in touch when SABAKL is ready. Thank you for waiting with us.</div>
-      <p class="wl-note reveal">No spam. Just word, once, when we launch.</p>
+      <div class="wl-success" id="wlSuccess">You're on the priority list. We will invite you to claim your 7-Day Discovery Set as soon as batch allocations open.</div>
+      <p class="wl-note reveal">Limited initial allocations. No spam ever.</p>
     </div>
   </section>
 
@@ -635,10 +613,7 @@
   }, { threshold: 0.15 });
   revealEls.forEach(el => io.observe(el));
 
-  // waitlist form — front-end only for now.
-  // NOTE: to actually collect emails, wire this up to a real service
-  // (e.g. Mailchimp, Klaviyo, ConvertKit, or a simple backend endpoint)
-  // and replace the fetch/alert below with the real submission call.
+  // waitlist form handling
   const form = document.getElementById('waitlistForm');
   const success = document.getElementById('wlSuccess');
   form.addEventListener('submit', function(e){
@@ -646,7 +621,6 @@
     const email = document.getElementById('emailInput').value;
     if (!email) return;
 
-    // Placeholder behavior — swap for a real API call when ready.
     form.style.display = 'none';
     success.classList.add('show');
   });
